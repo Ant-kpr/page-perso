@@ -1,0 +1,206 @@
+
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="preview.css">
+  <script src="preview.js" defer></script>
+  <title>Mon CV</title>
+</head>
+
+<body>
+
+  <header class="entete">
+    <h1 class="texte-image">𝑪𝒖𝒓𝒓𝒊𝒄𝒖𝒍𝒖𝒎 𝑽𝒊𝒕𝒂𝒆</h1>
+
+    <a style="cursor: pointer;" onclick="alert('Curriculum Vitae'); window.open('https://matias.me/nsfw/', '_blank');">
+      <img src="img/image-cv.png" alt="logo CV">
+    </a>
+
+    <nav class="menu">
+      <a href="#presentation">
+        <img src="img/presentation.png" alt="Présentation">
+        Présentation
+      </a>
+
+      <a href="#competences">
+        <img src="img/competence.png" alt="Compétences">
+        Compétences
+      </a>
+
+      <a href="#projets">
+        <img src="img/projets.png" alt="Projets">
+        Projets
+      </a>
+
+      <a href="#contact">
+        <img src="img/contact.png" alt="Contact">
+        Contact
+      </a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="presentation">
+      <h2>Présentation</h2>
+      <h3>Antoine K</h3>
+      <p>
+        Je m'appelle Antoine K., je suis en formation
+        de développeur web et web mobile !
+      </p>
+    </section>
+
+    <section id="competences">
+      <h2>Compétences</h2>
+      <p>Programmation</p>
+      <ul>
+        <li>JavaScript</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Terminal</li>
+      </ul>
+    </section>
+
+    <section id="projets">
+      <h2>Mes Réalisations</h2>
+
+      <div class="atelier-projets">
+
+        <div class="mes-liens">
+
+          <div class="categorie-projets">
+            <h3>Mes projets</h3>
+
+            <a href="https://github.com/Ant-kpr/Mon-Journal-de-Veille" target="_blank">
+              Mon Journal de Veille
+            </a>
+
+            <a href="https://ant-kpr.github.io/explorateur-musees/" target="_blank">
+              Explorateur Musées
+            </a>
+
+            <a href="https://ant-kpr.github.io/Musee-du-jour/" target="_blank">
+              Musée du jour
+            </a>
+
+            <a href="https://ant-kpr.github.io/Eau-de-parfum-Gabrielle/" target="_blank">
+              Eau de parfum Gabrielle
+            </a>
+          </div>
+
+          <div class="categorie-projets">
+            <h3>Mobile First</h3>
+
+            <div class="telephone">
+              <div class="ecran">
+                <h4>Mes projets mobiles</h4>
+
+                <a href="https://github.com/Ant-kpr/Mon-Journal-de-Veille"
+                   data-type="repository">
+                  Mon Journal de Veille
+                </a>
+
+                <a href="https://ant-kpr.github.io/explorateur-musees/">
+                  Explorateur Musées
+                </a>
+
+                <a href="https://ant-kpr.github.io/Musee-du-jour/">
+                  Musée du jour
+                </a>
+
+                <a href="https://ant-kpr.github.io/Eau-de-parfum-Gabrielle/">
+                  Eau de parfum Gabrielle
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="categorie-projets categorie-preview">
+            <h3>Aperçu des projets</h3>
+
+            <div class="television">
+              <div class="television-cadre">
+                <div class="television-ecran">
+                  <div class="preview-message" id="preview-message">
+                    <span class="preview-icone">⌁</span>
+                    <h4>Écran de prévisualisation</h4>
+                    <p>
+                      Sélectionne un projet sur ton téléphone
+                      pour l'afficher ici.
+                    </p>
+                  </div>
+
+                  <iframe
+                    id="preview-projet"
+                    title="Aperçu du projet"
+                    loading="lazy"
+                    hidden>
+                  </iframe>
+                </div>
+              </div>
+
+              <div class="television-commandes">
+                <span class="television-voyant"></span>
+                <span class="television-bouton"></span>
+                <span class="television-bouton"></span>
+              </div>
+            </div>
+
+            <p class="preview-nom" id="preview-nom">
+              Aucun projet sélectionné
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>
+        Pour me contacter veuillez si il vous plait remplire
+        les informations si dessous.
+      </p>
+
+      <form>
+        <fieldset>
+          <legend>Vos coordonnées</legend>
+
+          <label for="nom">Votre nom</label>
+          <input type="text" id="nom" name="nom">
+
+          <label for="email">Votre adresse e-mail</label>
+          <input type="email" id="email" name="email"
+                 autocomplete="email" required>
+        </fieldset>
+
+        <button type="submit">Envoyer</button>
+      </form>
+
+      <h3>Vous pouvez également me contacter via mon adresse E-mail</h3>
+      <h4>
+        <a href="mailto:antoine.koper@institutsolacroup.com" target="_blank">
+          antoine.koper@institutsolacroup.com
+        </a>
+      </h4>
+
+      <h3>Vous pouvez également me contacter via mon github</h3>
+      <h4>
+        <a href="https://github.com/Ant-kpr" target="_blank">
+          https://github.com/Ant-kpr
+        </a>
+      </h4>
+    </section>
+
+  </main>
+
+  <footer>
+    Réalisé par Antoine Koper |
+    <a href="https://github.com/Ant-kpr" target="_blank">Github</a>
+  </footer>
+
+</body>
+</html>
